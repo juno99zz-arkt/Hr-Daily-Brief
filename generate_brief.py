@@ -1045,7 +1045,7 @@ def render_card(category, data, period):
     arts = data.get("articles", [])
 
     if not arts:
-        items_html = '<div class="empty-state">수집된 기사가 없습니다.</div>'
+        items_html = '<div class="empty-state">오늘은 해당 주제의 신규 기사가 없습니다.</div>'
     else:
         items_html = ""
         for i, art in enumerate(arts, 1):
