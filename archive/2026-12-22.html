@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="삼성디스플레이 HR 피플팀 데일리 뉴스 브리핑 2026.12.22">
+<title>피플팀 데일리 브리핑 | 2026.12.22 아침 브리핑</title>
+<link rel="manifest" href="/Hr-Daily-Brief/manifest.json">
+<meta name="theme-color" content="#1A1A1A">
+<link rel="icon" href="/Hr-Daily-Brief/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="/Hr-Daily-Brief/icons/favicon-16.png" sizes="16x16">
+<link rel="apple-touch-icon" href="/Hr-Daily-Brief/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="데일리 브리핑">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Bebas+Neue&display=swap');
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Noto Sans KR',sans-serif;background:#FFFFFF;min-height:100vh;padding:48px 32px 80px;}
+.page-header{max-width:960px;margin:0 auto 28px;display:flex;align-items:flex-end;justify-content:space-between;padding-bottom:18px;border-bottom:3px solid #1A1A1A;}
+.page-label{font-size:12px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#999;margin-bottom:7px;}
+.page-title{font-size:34px;font-weight:900;color:#1A1A1A;}
+.page-date{font-size:15px;font-weight:500;color:#555;text-align:right;}
+.page-period{font-size:12px;color:#AAA;margin-top:4px;text-align:right;}
+.session-badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:1px;padding:4px 12px;border-radius:20px;margin-top:6px;}
+.session-morning{background:#FFF3CD;color:#856404;}
+.session-afternoon{background:#D1ECF1;color:#0C5460;}
+
+.install-banner{display:none;max-width:960px;margin:28px auto 0;background:#1A1A1A;color:#EDEAE3;border-radius:14px;padding:14px 20px;align-items:center;justify-content:space-between;gap:16px;font-size:13px;line-height:1.5;flex-wrap:wrap;}
+.install-banner.show{display:flex;}
+.install-banner b{font-weight:700;}
+.install-btn{flex-shrink:0;background:#EDEAE3;color:#1A1A1A;border:none;font-size:12px;font-weight:700;padding:8px 16px;border-radius:20px;cursor:pointer;}
+.install-close{flex-shrink:0;background:transparent;color:#999;border:none;font-size:18px;cursor:pointer;line-height:1;padding:0 4px;}
+
+.filter-bar{max-width:960px;margin:0 auto 32px;background:#fff;border-radius:16px;padding:18px 24px;box-shadow:0 2px 12px rgba(0,0,0,0.06);}
+.filter-label{font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#AAA;margin-bottom:12px;}
+.filter-checks{display:flex;flex-wrap:wrap;gap:10px;}
+.filter-checks label{display:flex;align-items:center;gap:7px;cursor:pointer;user-select:none;}
+.filter-checks input[type=checkbox]{width:16px;height:16px;cursor:pointer;accent-color:#1A1A1A;}
+.filter-checks .chip{font-size:12px;font-weight:700;padding:4px 12px;border-radius:20px;letter-spacing:0.3px;}
+.select-all{font-size:12px;font-weight:700;color:#888;background:#F0EEE9;border:none;padding:5px 14px;border-radius:20px;cursor:pointer;transition:background 0.15s;}
+.select-all:hover{background:#E5E2DC;color:#444;}
+
+.cards-grid{max-width:960px;margin:0 auto;display:flex;flex-direction:column;gap:32px;}
+.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.08);transition:opacity 0.2s;}
+.card.hidden{display:none;}
+.card-header{padding:28px 36px 24px;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;}
+.header-eyebrow{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:7px;}
+.header-title{font-size:28px;font-weight:900;color:#fff;line-height:1.2;}
+.header-sub{font-size:13.5px;color:rgba(255,255,255,0.5);margin-top:6px;line-height:1.5;}
+.badge{flex-shrink:0;font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;padding:5px 14px;border-radius:24px;margin-top:4px;white-space:nowrap;}
+.card-body{padding:20px 32px 8px;}
+.news-list{display:flex;flex-direction:column;gap:14px;}
+.news-item{display:flex;flex-direction:row;gap:20px;align-items:flex-start;padding:20px 22px;border-radius:14px;background:#FFFFFF;text-decoration:none;transition:background 0.15s,transform 0.12s;}
+.news-item:hover{background:#F7F9FC;transform:translateY(-2px);}
+.news-num{font-family:'Bebas Neue',sans-serif;font-size:44px;line-height:1;flex-shrink:0;min-width:36px;margin-top:2px;}
+.news-content{flex:1;min-width:0;}
+.news-tag-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:5px;}
+.source-badge{font-size:11.5px;color:#BBB;}
+.news-date{font-size:11.5px;color:#BBB;font-weight:400;}
+.news-headline{font-size:16px;font-weight:700;color:#1A1A1A;line-height:1.5;margin-bottom:9px;}
+.news-summary{font-size:13.5px;color:#555;line-height:1.8;margin-bottom:10px;}
+.accent-line{font-size:13px;color:#555;line-height:1.6;padding-left:12px;border-left:3px solid;font-weight:600;}
+.card-footer{padding:14px 36px 18px;border-top:2px solid;display:flex;align-items:center;justify-content:space-between;margin-top:12px;}
+.footer-label{font-size:12px;color:#CCC;font-weight:500;letter-spacing:0.8px;}
+.footer-date{font-size:13px;font-weight:700;}
+
+.empty-state{padding:32px;text-align:center;color:#BBB;font-size:14px;}
+
+/* 카드 색상 */
+.c1 .card-header{background:linear-gradient(135deg,#0A2342,#0D3260);}
+.c1 .badge{background:rgba(29,158,117,.25);color:#6EEFC7;border:1px solid rgba(29,158,117,.4);}
+.c1 .news-num,.c1 .accent-line{color:#1D9E75;}.c1 .tag{background:#E1F5EE;color:#085041;}
+.c1 .accent-line{border-color:#1D9E75;}.c1 .card-footer{border-color:#E1F5EE;}.c1 .footer-date{color:#1D9E75;}
+
+.c2 .card-header{background:linear-gradient(135deg,#2D0A0A,#4A1515);}
+.c2 .badge{background:rgba(226,75,74,.25);color:#FF9898;border:1px solid rgba(226,75,74,.4);}
+.c2 .news-num{color:#E24B4A;}.c2 .tag{background:#FCEBEB;color:#A32D2D;}
+.c2 .accent-line{border-color:#E24B4A;}.c2 .card-footer{border-color:#FCEBEB;}.c2 .footer-date{color:#A32D2D;}
+
+.c3 .card-header{background:linear-gradient(135deg,#2C1800,#4A2D00);}
+.c3 .badge{background:rgba(186,117,23,.3);color:#FAC775;border:1px solid rgba(186,117,23,.4);}
+.c3 .news-num{color:#BA7517;}.c3 .tag{background:#FAEEDA;color:#633806;}
+.c3 .accent-line{border-color:#BA7517;}.c3 .card-footer{border-color:#FAEEDA;}.c3 .footer-date{color:#BA7517;}
+
+.c4 .card-header{background:linear-gradient(135deg,#0F2E1A,#17472A);}
+.c4 .badge{background:rgba(99,153,34,.25);color:#AADF6A;border:1px solid rgba(99,153,34,.4);}
+.c4 .news-num{color:#639922;}.c4 .tag{background:#EAF3DE;color:#3B6D11;}
+.c4 .accent-line{border-color:#639922;}.c4 .card-footer{border-color:#EAF3DE;}.c4 .footer-date{color:#639922;}
+
+.c5 .card-header{background:linear-gradient(135deg,#0C1E3B,#162E58);}
+.c5 .badge{background:rgba(55,138,221,.25);color:#7EC3FF;border:1px solid rgba(55,138,221,.4);}
+.c5 .news-num{color:#378ADD;}.c5 .tag{background:#E6F1FB;color:#0C447C;}
+.c5 .accent-line{border-color:#378ADD;}.c5 .card-footer{border-color:#E6F1FB;}.c5 .footer-date{color:#185FA5;}
+
+.c6 .card-header{background:linear-gradient(135deg,#1A0A30,#2E1555);}
+.c6 .badge{background:rgba(127,119,221,.3);color:#CECBF6;border:1px solid rgba(127,119,221,.4);}
+.c6 .news-num{color:#7F77DD;}.c6 .tag{background:#EEEDFE;color:#3C3489;}
+.c6 .accent-line{border-color:#7F77DD;}.c6 .card-footer{border-color:#EEEDFE;}.c6 .footer-date{color:#534AB7;}
+
+.c7 .card-header{background:linear-gradient(135deg,#003366,#005599);}
+.c7 .badge{background:rgba(0,120,220,.3);color:#7ECFFF;border:1px solid rgba(0,120,220,.4);}
+.c7 .news-num{color:#0078DC;}.c7 .tag{background:#E0F2FF;color:#004C8C;}
+.c7 .accent-line{border-color:#0078DC;}.c7 .card-footer{border-color:#E0F2FF;}.c7 .footer-date{color:#0057B3;}
+.c8 .card-header{background:linear-gradient(135deg,#1A1A2E,#16213E);}
+.c8 .badge{background:rgba(229,57,53,.25);color:#FF8A80;border:1px solid rgba(229,57,53,.4);}
+.c8 .news-num{color:#E53935;}.c8 .tag{background:#FEEBEE;color:#B71C1C;}
+.c8 .accent-line{border-color:#E53935;}.c8 .card-footer{border-color:#FEEBEE;}.c8 .footer-date{color:#C62828;}
+
+/* 체크박스 칩 */
+.chip-c1{background:#E1F5EE;color:#085041;}.chip-c2{background:#FCEBEB;color:#A32D2D;}
+.chip-c3{background:#FAEEDA;color:#633806;}.chip-c4{background:#EAF3DE;color:#3B6D11;}
+.chip-c5{background:#E6F1FB;color:#0C447C;}.chip-c6{background:#EEEDFE;color:#3C3489;}
+.chip-c7{background:#E0F2FF;color:#004C8C;}.chip-c8{background:#FEEBEE;color:#B71C1C;}
+.page-footer{max-width:960px;margin:36px auto 0;display:flex;align-items:center;justify-content:space-between;padding-top:16px;border-top:1px solid #CCC;}
+.footer-note{font-size:12px;color:#AAA;line-height:1.6;}
+.footer-tag{font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#BBB;}
+
+@media(max-width:640px){
+  body{padding:20px 14px 60px;}
+  .page-header{flex-direction:column;align-items:flex-start;gap:10px;}
+  .page-title{font-size:26px;}
+  .filter-bar{padding:14px 16px;}
+  .card-header{padding:20px 20px 18px;}
+  .header-title{font-size:22px;}
+  .card-body{padding:14px 14px 6px;}
+  .news-item{padding:16px 14px;gap:14px;}
+  .news-num{font-size:34px;}
+  .card-footer{padding:12px 20px 14px;}
+}
+</style>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/Hr-Daily-Brief/sw.js', { scope: '/Hr-Daily-Brief/' }).catch(() => {});
+  });
+}
+</script>
+</head>
+<body>
+
+<div class="page-header">
+  <div>
+    <div class="page-label">Samsung Display · People Team Daily</div>
+    <div class="page-title">피플팀 데일리 뉴스 브리핑</div>
+    <span class="session-badge session-morning">아침 브리핑 (07:00)</span>
+  </div>
+  <div>
+    <div class="page-date">2026년 12월 22일 (화)</div>
+    <div class="page-period">수집 기간 : 2026.12.21 – 12.22</div>
+    <div class="page-period" style="color:#BBB;font-size:11px;">생성: 2026.12.22 05:34</div>
+  </div>
+</div>
+
+<div class="cards-grid">
+
+<div class="card c1" id="c1">
+  <div class="card-header">
+    <div>
+      <div class="header-eyebrow">Samsung Business</div>
+      <div class="header-title">삼성 비즈니스</div>
+      <div class="header-sub">삼성디스플레이·삼성전자 산업·제품·실적·투자 동향</div>
+    </div>
+    <span class="badge">Business</span>
+  </div>
+  <div class="card-body"><div class="news-list">
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1YVUU0bzRBaVZkbnJia0tqM241Q1ZhRThIdXo3TkdyUzMxYlp0RHZkck50OEpnd0RDNmV0dm5reUxycGsxVmNJTWkzc2ZlZ0U3ZTZXcG9yQnB0STM4aHMyU2NMdndEd1AwN1JubEFR0gFwQVVfeXFMTjVsRzI4R1VpNjkzWnU4b1otYkNLcW5uOVNydlUxX0RReWZWYTFYV2RkeHliNWlCYkFSc0h0TUZWWkd3STBGTmhqRGJkc2ZEOEVHXzdtSy0xX1N3Y0ltalJHMWx0dUY0SVBkRkN1YVYxZg?oc=5" target="_blank" rel="noopener" data-src-title="삼성디스플레이, '퀀텀 크로마' 검증 통과…색 표현 4개 항목 기준 상회">
+        <div class="news-num">01</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">QD-OLED 검증</span>
+            <span class="source-badge">뉴스케이프 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">삼성디스플레이 QD-OLED, '퀀텀 크로마' 검증 통과…색 표현 4개 항목 기준 상회</div>
+          <div class="news-summary">삼성디스플레이의 QD-OLED가 글로벌 인증기업 UL 솔루션즈의 '퀀텀 크로마' 검증을 통과했다고 21일 밝혔다. 색 표현 성능 4개 항목 모두 기준치를 웃돌았다.</div>
+          <div class="accent-line">→ 대외 기술 검증 성과가 나온 만큼, 기술 인재 채용과 사내 기술 역량 홍보에 활용할 수 있는 소재다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HYWJvbDVLeFBpTW16NGdQMTViVzVGbkJ1QnUwb1VWbmpnRjlsS3hTOXRMRVZIalB4QXFVRlcxTWlEMzVkYldILVozYzRDdm5ocXRNM2pnYi01TGRfd0VlcQ?oc=5" target="_blank" rel="noopener" data-src-title="삼성전자·SK하이닉스, 반도체 투자 120조…내년 더 늘린다">
+        <div class="news-num">02</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">반도체 투자</span>
+            <span class="source-badge">메트로신문 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">삼성전자·SK하이닉스, 반도체 투자 120조…내년 더 늘린다</div>
+          <div class="news-summary">삼성전자와 SK하이닉스가 AI발 메모리 공급난에 대응해 올해 총 120조원대 설비투자를 집행할 전망이다. 내년에는 신규 생산시설 확충과 차세대 메모리 양산을 위한 장비 투자가 본격화된다.</div>
+          <div class="accent-line">→ 반도체 설비투자 확대는 관련 인력 수요 증가로 이어질 수 있어, 중장기 채용 계획 수립 시 참고가 필요하다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOaG5WV0tOdzFqMjJPMzMyb3R0bnBIZF9zRVFWdE5TTE5pOHVVbHFKekJaTEd5SUtjVjR6Mkktc3l4TjJEcEFGT1pkeEM4REdNMXFLdE45cDBNZ2ZHNkFqNWhhZ1NGV0c1ZThRa2o1RlNGMFVWbEhjRU04MjlIdmY3R2VB?oc=5" target="_blank" rel="noopener" data-src-title="삼성, 동남아 AI·반도체 교육 확대…인재 경쟁 가열">
+        <div class="news-num">03</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">동남아 인재</span>
+            <span class="source-badge">글로벌이코노믹 |</span>
+            <span class="news-date">2026.12.22</span>
+          </div>
+          <div class="news-headline">삼성, 동남아 AI·반도체 교육 확대…인재 경쟁 가열</div>
+          <div class="news-summary">삼성전자가 동남아와 오세아니아 지역에서 청소년 기술 경연대회와 대학생 반도체 전문교육을 확대하고 있다. 말레이시아 정보기술 매체 프로덕트네이션은 아시아·태평양 7개국 학생들이 참여한 '솔브 포 투모로우 2026' 소식을 12월 21일 전했다.</div>
+          <div class="accent-line">→ 해외 인재 육성과 현지 채용 경쟁 동향을 보여주므로, 글로벌 인재 확보 전략 검토에 참고할 만하다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE96dUlYcUF3b2lPSW5XZGJBTmJWbGZISTNTcHRkWVZ5RVVYcWh1U1ptSXNIYmdKVGRnU0MzeUJZeWtrWDlCc1k2V2lTa1BRbzV4V05yQXhuQjg5YXgxUzdpWENjUGI?oc=5" target="_blank" rel="noopener" data-src-title="삼성전자·SK하이닉스, 4분기도 사상 최대 전망…전방 수요 둔화 변수로">
+        <div class="news-num">04</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">실적 전망</span>
+            <span class="source-badge">디지털데일리 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">삼성전자·SK하이닉스, 4분기도 사상 최대 전망…전방 수요 둔화 변수로</div>
+          <div class="news-summary">삼성전자와 SK하이닉스가 올해 4분기 나란히 사상 최대 실적을 경신할 전망이다. 다만 스마트폰·PC 등 전방 산업의 수요 둔화가 변수로 꼽힌다.</div>
+          <div class="accent-line">→ 실적 호조 전망은 성과보상과 인재 유치 여력에 영향을 줄 수 있어, 보상 체계 점검 시 함께 살펴볼 필요가 있다.</div>
+        </div>
+      </a>
+  </div></div>
+</div>
+<div class="card c2" id="c2">
+  <div class="card-header">
+    <div>
+      <div class="header-eyebrow">Samsung Labor Relations</div>
+      <div class="header-title">삼성 노사관계 이슈</div>
+      <div class="header-sub">노조·교섭·파업·임금·성과급·쟁의 동향</div>
+    </div>
+    <span class="badge">Labor</span>
+  </div>
+  <div class="card-body"><div class="news-list">
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZcnRoOEtxN09Jc0xfbDU5SmQwdE9aSUpmUWczS2xKZUo5d3U4M3VGT0N2MjNmbjU0Mkdnb0hLRUc1TUlZQkN2eUVkZGZ6cWNfSzd1eTFQT0Q4b2I2aHpoSzNkeEEya2Y4OEE2bEExd1U?oc=5" target="_blank" rel="noopener" data-src-title="[삼성 DS노조 해부] ⑤ 조합원 5만명인데 대의원 ’0명’…위원장, 측근 통한 권력 사유화 By FinancialPost">
+        <div class="news-num">01</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">DS노조 내부</span>
+            <span class="source-badge">Investing.com 한국어 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">삼성 DS노조 조합원 5만명인데 대의원 '0명'…위원장 권력 사유화 의혹</div>
+          <div class="news-summary">삼성 DS노조의 조합원은 5만 명이지만 대의원은 0명인 것으로 보도됐다. 기사는 위원장이 측근을 통해 권력을 사유화하고 있다고 전했다. 시리즈 기획 '삼성 DS노조 해부'의 다섯 번째 편이다.</div>
+          <div class="accent-line">→ DS 부문 노조의 대의원 구조와 지도부 운영 방식이 노사 협의 체계의 신뢰성에 직결되므로, 현장 대표성 점검이 필요하다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5UcElRMkpuVTZiMmJSM1dIc3B2X2pRTVJMSFdWaUI1MWZMVV9IU1hxdzVDVUVabzNZaEF5UnQ0VEI3NU92YVM1Wk52Q3RKZktDaFAtcHE0OEx2ZjlpdHVJbE4wYjhOZzQ4WXc?oc=5" target="_blank" rel="noopener" data-src-title="[연말기획 / 반도체 호황의 몫 ②] '투명한 성과금' 요구···사정 달랐던 삼성전자·SK하이닉스">
+        <div class="news-num">02</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">성과급 투명성</span>
+            <span class="source-badge">서울파이낸스 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">반도체 호황 속 '투명한 성과금' 요구…삼성전자·SK하이닉스 사정 비교</div>
+          <div class="news-summary">반도체 호황의 몫을 다룬 연말기획 기사 두 번째 편으로, '투명한 성과금'을 요구하는 목소리를 전했다. 삼성전자와 SK하이닉스의 성과금 상황은 서로 달랐다고 짚었다.</div>
+          <div class="accent-line">→ 반도체 호황에 따른 성과급 산정과 공개 기준이 노조의 핵심 요구로 떠올라, 보상 체계의 설명 방식을 재점검할 시점이다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jTlNvOGxQdEY0OTZmdXAta0pCdWloZms5d00zM1FSOGVtV3FQaTZtaHRITWFFckFlS0lkcG55Nnp6REdfc200TUtiSDhFYzhzSGNlZzc4RW03MEppWjM3al9mSkhXX0pB?oc=5" target="_blank" rel="noopener" data-src-title="[초점] 삼성바이오로직스 존 림號, '임단협 1년' 노사 갈등 장기화…돌파구 '안갯속'①">
+        <div class="news-num">03</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">관계사 임단협</span>
+            <span class="source-badge">뉴스워치 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">삼성바이오로직스 임단협 1년째 노사 갈등 장기화…돌파구 불투명</div>
+          <div class="news-summary">삼성바이오로직스 노사의 임금·성과급 관련 임금단체협약(임단협) 대립이 1년 가까이 이어지고 있다. 노사는 지난달 17일 교섭을 재개했으나 합의점을 찾지 못했으며, 노조는 같은달 6일 2차 부분파업에 돌입했다. 존 림 대표는 올해 대표이사 3연임에 성공했지만 노조와의 갈등 완화보다 강경 기조로 일관하고 있다는 지적이 나온다.</div>
+          <div class="accent-line">→ 관계사 임단협이 1년을 넘기며 장기화된 만큼, 그룹 차원의 노사 대응 기준과 교섭 전략을 공유할 필요가 있다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJUU4wSHVuRWh5eUlnV1lUczA0a3JsRjV5VVdtc0k1V05kZU5HRE94T1NQVzRjZW9FYzY2a3VMTWxmc0NWOXhoX2owQWgzUlJSV29n?oc=5" target="_blank" rel="noopener" data-src-title="세계 최초 100조 찍은 삼성…남은 건 '勞使 통합'">
+        <div class="news-num">04</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">노사 통합 과제</span>
+            <span class="source-badge">경제타임스 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">'100조' 고지 오른 삼성…남은 과제는 '노사 통합'</div>
+          <div class="news-summary">삼성이 세계 최초로 100조 고지를 넘어섰다는 성과를 조명했다. 기사는 이와 함께 노사 통합이 남은 과제라고 짚었다.</div>
+          <div class="accent-line">→ 역대급 실적을 기록한 상황에서 노사 신뢰 회복과 통합이 과제로 제기되어, 조직 내 노사 소통 강화 방안을 검토할 필요가 있다.</div>
+        </div>
+      </a>
+  </div></div>
+</div>
+<div class="card c3" id="c3">
+  <div class="card-header">
+    <div>
+      <div class="header-eyebrow">Korea Labor Trend</div>
+      <div class="header-title">대한민국 노동 관련</div>
+      <div class="header-sub">노동시장·노동부 정책·법령·판례·고용·해고</div>
+    </div>
+    <span class="badge">KR Labor</span>
+  </div>
+  <div class="card-body"><div class="news-list">
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LSFp3SWFFQWJ1ZzVOODJtejA5SG84VkNWbVZ3aXVBVFdyNWlFUEcxdkhPUGJlZnlFM2tnMnV1djZwdWFJUTU4eFpZcGxiZFhYZGlDRmFiNTl5aDTSAWBBVV95cUxPeEc3QnZRcl9pSFVqaDFmMWZGeXY5azBKTk03QmFyanB5LWZVWUtYT2gyX1l0c0dzTW00ZUFWWWRsYldFa0NURlJ4eEdFdHFvY1B4Zy1VanBhV196WEdWbno?oc=5" target="_blank" rel="noopener" data-src-title="공공부문 200곳중 162곳 비정규직 처우 위법…364일 계약 꼼수도">
+        <div class="news-num">01</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">비정규직 감독</span>
+            <span class="source-badge">연합뉴스 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">공공부문 200곳 중 162곳 비정규직 처우 위법…364일 계약 꼼수도</div>
+          <div class="news-summary">정부가 공공부문 200개 기관의 비정규직 근로조건을 집중감독한 결과, 81%에 달하는 162곳에서 노동관계법 위반이 확인됐다. 근로계약서와 임금명세서의 필수사항을 적지 않은 사례는 167건으로 집계됐으며, 364일 단위로 계약을 반복하는 방식의 계약 꼼수도 드러났다.</div>
+          <div class="accent-line">→ 공공부문에서 비정규직 계약과 처우에 대한 점검이 강화되고 있는 만큼, 자사 기간제·파견 계약 기간과 처우 기준을 선제적으로 점검할 필요가 있다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zYjZhWWhKX2MyeVA0YnVhWE5WOGo2dG5yNy0xX0g0Q1BNQ3R3R0hxWFV4LVZfRERqaFJtOEZvTkZlREZ6ZzdqYWk5Y1k5NWNTQXd4TXhfemtKbTYzOXhCbdIBeEFVX3lxTFBINkp6UjRpQzNGYlRoTlRpRW9td0d0Z0tsNkFHS2FRR2lxeFBzbjhuVzRHcVduajhCSmVFU280QWxoV2ltU1ZhNmE1TWJtOFBUaVdwWG54UG1uQzByZW1MOUFMaHdtLTcxVnFjS3BOV2lQbUVGLU0zSg?oc=5" target="_blank" rel="noopener" data-src-title="고용센터 서비스 연계 36만건…내년 기업지원전담팀 구성">
+        <div class="news-num">02</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">고용센터 지원</span>
+            <span class="source-badge">뉴시스 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">고용센터 서비스 연계 36만건…내년 기업지원전담팀 구성</div>
+          <div class="news-summary">올해 11월 말까지 전국 고용센터의 고용·복지·서민금융 등 서비스 연계 실적이 36만 건을 넘어섰다. 고용센터의 특화 고용서비스를 통해 취업한 구직자는 9062명으로 집계됐다. 고용노동부는 고용센터에 기업지원전담팀을 구성해 양질의 일자리를 발굴할 계획이다.</div>
+          <div class="accent-line">→ 고용센터에 기업지원전담팀이 구성될 예정이므로, 채용과 고용유지 지원제도의 활용 방안을 사전에 확인해 둘 필요가 있다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE80WXE2RU5sWDlJN2lfZDIzUHZnMUFyZkxYX2xNb1REUFE5VEpQMHBIcUVONmVGb1RHY0V6cERBVmJHY29UMVlnNjIwYjg5VGxIcjJOd21yMUhybXNP?oc=5" target="_blank" rel="noopener" data-src-title="[단독] 채용 플랫폼 웍스피어, 근로기준법 위반 시정명령…구조조정 차질 빚나">
+        <div class="news-num">03</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">근로기준법 시정</span>
+            <span class="source-badge">뉴스핌 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">채용 플랫폼 웍스피어, 근로기준법 위반 시정명령…구조조정 차질</div>
+          <div class="news-summary">채용 플랫폼 웍스피어가 지난 9월 서울지방고용노동청의 근로감독에서 근로기준법 위반으로 시정명령을 받았다. 구조조정을 추진하는 과정에서 근로자에게 불리하게 취업규칙을 변경하며 법정 통지와 동의 절차를 거치지 않은 것이 원인이다. 회사는 현재 시정 조치를 진행 중이다.</div>
+          <div class="accent-line">→ 취업규칙 변경 시 법정 통지와 동의 절차를 지키지 않으면 구조조정 일정에도 영향을 줄 수 있으므로, 인사·노무 프로세스의 법 준수 여부를 점검할 필요가 있다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE44UkFQLXlKXzhRdElSTVdHUm00T1VxM1NMUHNiTWlSOUJmbC0tWFpPem9sTnAwNERjcl9zcGlvcTR3UVhhdXVRLVRpYWJSbWtYRkF3RzVURVFsMjh2THEzdtIBeEFVX3lxTE1Eam81RmtydzNheWZtWWVYOUtTdUZHNExYN3RaVmstRHhNN3dRbWRhY2pEdmhpaDlsUldiV0YwUmRCZXl0T0hNR25HRVV1S081N29wV3Y0ak91ZVJzb1FOYXpJcGxEeXNBTGNTc0pKeFJHcG9NUU9XRw?oc=5" target="_blank" rel="noopener" data-src-title="현대건설 에코델타시티 현장 교량 전도, 중대재해로 뒤늦게 판정">
+        <div class="news-num">04</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">중대재해 판정</span>
+            <span class="source-badge">뉴시스 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">현대건설 에코델타시티 현장 교량 전도, 중대재해로 뒤늦게 판정</div>
+          <div class="news-summary">현대건설이 시공하는 부산 에코델타시티 건설현장에서 지난 6월 11일 발생한 교량 거더 전도 사고가 고용노동부로부터 중대재해 판정을 받았다. 교량 거더를 설치하던 중 거더가 넘어지면서 작업자 2명이 다쳤다. 현대건설이 21일 공시를 통해 이 사실을 알렸다.</div>
+          <div class="accent-line">→ 협력사를 포함한 현장 안전관리 체계와 사고 보고 절차를 재점검할 필요가 있다.</div>
+        </div>
+      </a>
+  </div></div>
+</div>
+<div class="card c4" id="c4">
+  <div class="card-header">
+    <div>
+      <div class="header-eyebrow">Safety & Mental Health</div>
+      <div class="header-title">삼성 마음건강 · 산재</div>
+      <div class="header-sub">산재·직업병·정신건강·마음건강</div>
+    </div>
+    <span class="badge">Safety</span>
+  </div>
+  <div class="card-body"><div class="news-list">
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMie0FVX3lxTE5Wd1U4NldHU1hBVU14clRuQnJfeFY3WVRnS0s3YTJZRlc3bnhTWmw4eUV2aDRTcmVEQkpsZ05JZGZZcEFaSFh6dW85NU1qV08xSVlaYU5aTy1lZkdKSGNuTzVHVmxoV0dRMFVjWWFZMEJHLU1WMGZpSW1mRdIBe0FVX3lxTFB5OXFEUmdreDVFOUxzd3ZYcjYtRXVkb1Jzc1FDanNNRWI3R3YwWEQ5NS1RUmVwYXhadmFlalVZM08yWDA1cVZxMTAzeU1rMFdOaV9VMUJFZU9sNUFFZ1Fld05MbnpLTjNkY0tlcXhpUjh2SjRlcEE0NWFJQQ?oc=5" target="_blank" rel="noopener" data-src-title="반도체 호황의 그늘‥위험은 '파란 방진복' 몫?">
+        <div class="news-num">01</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">반도체 현장안전</span>
+            <span class="source-badge">MBC 뉴스 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">반도체 호황의 그늘, 위험은 '파란 방진복' 몫인가</div>
+          <div class="news-summary">반도체 호황 속에서 삼성전자 관련 분야 정규직에게는 수억 원대 성과급이 거론되고 있다. 같은 공장에서 위험한 작업을 맡은 하청노동자의 처우와 안전 문제가 제기됐다. 기사는 현장의 위험이 '파란 방진복' 작업자에게 돌아가는 현실을 짚었다.</div>
+          <div class="accent-line">→ 반도체·디스플레이 생산 현장의 작업자 위험 실태를 점검하고, 현장 안전보건 관리 기준을 재확인할 필요가 있다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5PUW84cnE1VTJlQjhJam95Ym5QTEpqV2ZFSWFOS2Z0dkRmSF8xWGUyaG9fOG5KN3pYYVI4dEE2NWRBZUpiVWU2S1hRRWF4SUlUVF96LWpBZXNITmNCeUw4V0Uyc2JCOWwwTHc?oc=5" target="_blank" rel="noopener" data-src-title="노동자 숨졌는데 입찰 평가에선 빠졌다…창원시 115억 사업 다시 따낸 원청">
+        <div class="news-num">02</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">원청 중대재해</span>
+            <span class="source-badge">경남도민일보 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">노동자 숨졌는데 입찰 평가서 빠진 원청, 115억 사업 재수주</div>
+          <div class="news-summary">창원시가 관리를 맡긴 하수시설에서 하청노동자가 숨졌지만, 고용노동부가 산업재해 발생 내역을 공표하지 않았다. 이로 인해 원청업체는 산재 감점 없이 창원시 공공사업을 다시 따냈다.</div>
+          <div class="accent-line">→ 협력사·원청 간 중대재해 이력이 협력업체 선정과 평가에 어떻게 반영되는지, 사내 협력사 관리 기준을 점검해야 한다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiTEFVX3lxTE92M3FDNmxZb2VGVEpmMk5xLWoycFlUd3ZGLTlWN2ZOV2w0ZkhISzl3WlJtdVZrcV9SRHJ5cjgwQnRZd3dDMDJ1YzVTeVQ?oc=5" target="_blank" rel="noopener" data-src-title="'압착 사망사고' 중처법 위반 대표이사 징역 1년 2개월">
+        <div class="news-num">03</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">중처법 실형</span>
+            <span class="source-badge">대구MBC |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">'압착 사망사고' 중처법 위반 대표이사 징역 1년 2개월</div>
+          <div class="news-summary">중대재해처벌법 위반 혐의로 기소된 모 건설사 대표이사 A씨에게 징역 1년 2개월이 선고됐다. 이번 사건은 B씨가 압착사고로 숨진 사고와 관련된다.</div>
+          <div class="accent-line">→ 경영책임자의 중대재해처벌법 책임이 실형으로 이어진 만큼, 안전보건 관리체계와 경영진 보고 체계를 즉시 점검할 필요가 있다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yYXI4Y2NQWGp4YlgtQTg5am9rTGQxc05ydjg0MlRad1BSMmhwdzFVSzZFRHZQZEY5UVlBRUt5bW5Wd0tDdTRsYS0yUXdDYzRpbU5nU1VZNFJRZw?oc=5" target="_blank" rel="noopener" data-src-title="충남, 산재 사망 절반으로 줄인다…노사민정 맞손">
+        <div class="news-num">04</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">산재사망 감축</span>
+            <span class="source-badge">한국경제 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">충남, 산재 사망 절반으로 줄인다…노사민정 맞손</div>
+          <div class="news-summary">충남 노사민정협의회는 예산에서 열린 하반기 협의회 및 성과보고회에서 '지역 중대산재 예방 사각지대 해소 공동선언'을 채택했다. 2030년까지 산재 사망자를 50% 줄이는 것이 목표이며, 소규모 사업장과 이주노동자의 안전을 강화하고 지붕·고소작업 추락사고 예방에 집중하기로 했다.</div>
+          <div class="accent-line">→ 2030년 산재 사망 50% 감축이라는 지역 목표가 제시된 만큼, 사내 산재 예방 목표 설정과 노사 협의체 운영 방향을 함께 검토할 필요가 있다.</div>
+        </div>
+      </a>
+  </div></div>
+</div>
+<div class="card c5" id="c5">
+  <div class="card-header">
+    <div>
+      <div class="header-eyebrow">Global AI Trend</div>
+      <div class="header-title">최신 AI 이슈</div>
+      <div class="header-sub">생성형AI·에이전트·피지컬AI·HR AI·규제·딥페이크</div>
+    </div>
+    <span class="badge">AI Trend</span>
+  </div>
+  <div class="card-body"><div class="news-list">
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiakFVX3lxTE5adG94THRiYzE2UEVSSDVJUDZOLTZZWlJJNmxqQ3M4UGVwNU9aMXV3ZGhDdVBFYV9zSGxDZ1FaWlRoYUR6RUk3WklTQTZhTER4X1ZPLUlvd09IWkR2V0p3MTBmZHZDVm9KYnc?oc=5" target="_blank" rel="noopener" data-src-title="NIA, '생성형 AI 이용 데이터 및 직업 유형별 고용 추이 분석' 발간">
+        <div class="news-num">01</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">AI·고용분석</span>
+            <span class="source-badge">컨슈머타임스 |</span>
+            <span class="news-date">2026.12.22</span>
+          </div>
+          <div class="news-headline">NIA, 생성형 AI 이용 데이터·직업 유형별 고용 추이 분석 발간</div>
+          <div class="news-summary">한국지능정보사회진흥원(NIA)이 국내 생성형 AI 활용 실태와 AI 전환 특성에 따른 직업별 고용 변화를 분석한 보고서를 발간했다. 보고서는 '생성형 AI 이용 데이터 및 직업 유형별 고용 추이 분석'이라는 제목으로 공개됐다.</div>
+          <div class="accent-line">→ 직무별 AI 노출과 고용 변화를 보여주는 자료로, 직무 설계와 인력 계획 수립 시 참고할 수 있다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMirwNBVV95cUxPLXNKcHg4MEJHRHl0a3B6Z3VjdnVEelVxb2JoWGszdGVaT0FSSDVIek82aWxwMFoyOGJYOXhfdUFxaTU3UGtVOGtOVm4tS1l3SnRKcVlRZW5iVldhdFFxY01zemxCQWVuNU8zM2RCVC1jaGN1T0NzM3FuRnhycVJuRWthSmYwcDA3bFdsaFB1YVdReGNvTmhaTEYyNXdiZGM0SFR3dTlwcEVWUXdMMVdHQ3Y0M0hickZlWmtDM3dzUWxaNkQ4bFdJYzdBcXpYbUxKLTUtemd1amFZQTNXZ2tKdk5EZG9HWXExcUVuWmR2RjkxSG55N01DZnYtSkFuX0ZsaU1uZ3h2eVdKLTBtbjB3eW9WcFRYbDI1M0phSWpJcHpoQnA3U1hlZU5RaTlvOGNBSXA4emw5SUdmWFJTYWFaUE9pRklWV1FTTlpESkhUcTY3TXBhSUM5N3FVbEJlSTl6VDNpMkUyMkVXSkM1b3dNbWhKNHE5S2IyRjAzTTFJMlRMencxb3dvbDBuWFFSZXFSYzNkTDFGaUNQSkhoRVduT0dpNlFxRHpDRU1Gc1Bzdw?oc=5" target="_blank" rel="noopener" data-src-title="미 상원, 대중 AI 반도체 수출규제 강화 법안 만장일치 통과…하원 21일 심의">
+        <div class="news-num">02</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">AI 수출규제</span>
+            <span class="source-badge">Korea Times Chicago |</span>
+            <span class="news-date">2026.12.22</span>
+          </div>
+          <div class="news-headline">미 상원, 대중 AI 반도체 수출규제 강화 법안 만장일치 통과</div>
+          <div class="news-summary">미국 상원이 중국을 대상으로 한 첨단 AI 반도체 수출규제를 강화하는 법안을 만장일치로 통과시켰다. 법안은 하원에서 21일 심의될 예정이다.</div>
+          <div class="accent-line">→ 첨단 AI 반도체 공급망과 관련 기업의 사업 환경에 영향을 줄 수 있어, 해외 거점 인력 관리 시 규제 동향을 점검할 필요가 있다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE14LTZ3TDV1RGpBem1nS2JiVEJqLWJCRzdtdXNkT1BpYkNMa3c0cXBKNWJmWHpZQlZEWU9WRTBTeTJYd2Y3eWJWRWg0Y0hBSEs1QTk5Vi1MWXFCVFEx?oc=5" target="_blank" rel="noopener" data-src-title="앤스로픽, AI 에이전트 무단 행동 방지·인간 통제 강화…'클로드 헌법' 개정">
+        <div class="news-num">03</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">AI에이전트 통제</span>
+            <span class="source-badge">뉴스핌 |</span>
+            <span class="news-date">2026.12.22</span>
+          </div>
+          <div class="news-headline">앤스로픽, '클로드 헌법' 개정…AI 에이전트 무단 행동 방지·인간 통제 강화</div>
+          <div class="news-summary">앤스로픽은 21일(현지시간) 자율형 AI 에이전트의 무단 행동과 유해 행위를 방지하고 인간의 통제권을 강화하기 위해 클로드의 행동지침을 개정했다. 뉴스핌 이상민 특파원이 이를 보도했다.</div>
+          <div class="accent-line">→ 업무용 AI 에이전트를 도입할 때 권한 범위와 사람의 승인 절차를 어떻게 설정할지 기준을 세우는 데 참고가 된다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNNFo3MmRXNnVsR0ExWVd4RnNhQ1VqTHpadGh1c0FMV2dBTDczaVpQbXk4UWRlbldETUpWRGpYMW1zdWtaZmpoVEpIdUFOcEgwTEd4TGRCMFhweVhjcmllTXVhRGRhREpZSEc0RU9yWml5eTd5WmJzTmZpWWxnQzNlcUhobw?oc=5" target="_blank" rel="noopener" data-src-title="미국인 70% &quot;1년내 AI가 중대 위기 초래 우려&quot;">
+        <div class="news-num">04</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">AI 위기인식</span>
+            <span class="source-badge">조선일보 |</span>
+            <span class="news-date">2026.12.22</span>
+          </div>
+          <div class="news-headline">미국인 70% "1년내 AI가 중대 위기 초래 우려"</div>
+          <div class="news-summary">미국인 10명 중 7명이 향후 1년 안에 AI로 인한 중대한 위기가 발생할 가능성을 우려하는 것으로 나타났다. 미 워싱턴포스트와 입소스가 실시한 조사에서 응답자의 68%는 정부의 AI 규제가 충분하지 않다고 답했다.</div>
+          <div class="accent-line">→ 구성원들의 AI에 대한 불안과 신뢰 수준을 파악해, 사내 AI 도입 시 커뮤니케이션과 교육 방향을 설계하는 데 참고할 수 있다.</div>
+        </div>
+      </a>
+  </div></div>
+</div>
+<div class="card c6" id="c6">
+  <div class="card-header">
+    <div>
+      <div class="header-eyebrow">Global Big Tech</div>
+      <div class="header-title">글로벌 빅테크 뉴스</div>
+      <div class="header-sub">미국 빅테크·반도체·AI기업·CapEx·데이터센터</div>
+    </div>
+    <span class="badge">Big Tech</span>
+  </div>
+  <div class="card-body"><div class="news-list">
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWQXA4SHgtbWNfTUZOeGRLNFNYN3Blbmp5S2FLX294b3BZT2VvSVJUMzI5aFE4eGpQaFFoMkNudnk4NE90cFk0YWZkeHZxN0RmNmxMZkw2Y3lnQnc?oc=5" target="_blank" rel="noopener" data-src-title="중국 AI 특수 누리다…엔비디아, 고객사에 ‘중국인 퇴출’ 요구">
+        <div class="news-num">01</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">엔비디아·인력</span>
+            <span class="source-badge">KBS 뉴스 |</span>
+            <span class="news-date">2026.12.22</span>
+          </div>
+          <div class="news-headline">엔비디아, 고객사에 중국인 경영진·투자자 퇴출 요구</div>
+          <div class="news-summary">미국 AI 반도체 기업 엔비디아가 동남아시아를 거점으로 중국의 AI 수요를 흡수하며 특수를 누렸다. 이후 수출 통제 관련 감시가 강화되자 현지 고객사들에 중국인 경영진과 투자자의 퇴출을 요구한 것으로 전해졌다.</div>
+          <div class="accent-line">→ 국적 기준 인력 배제 요구는 글로벌 인력 운영과 외국인 직원 관리 정책에 직접 영향을 줄 수 있어 법적·윤리적 검토가 필요합니다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMic0FVX3lxTFB1TnZuUUlSTVBzTHNEUlM3WTBTRFNqMTF3bXlNWHZWcHowMEhRZlpHcEl6QWlfUmhuTzdkOEVpZld6X05WSTA0ZTFQOU9PYm5LaEV1dmhDSW5NUzVEdkI1OUQ1MjNHRXp0cUZwTWMzZ1pMZGvSAXZBVV95cUxOUkg5X21pOEc4OTRjOXQyYUNwZDFQSnFLS1hpajNqbVJuQUhlM21KRzVraml0NXgyTlJXQ0dfVG5HY0c4dTJIb3hBU24xbUkyLW9RWjFZRFdDMHZLZm1DOTRVYWNRY0gtQ3lkMC15cU9XM0c1SjN3?oc=5" target="_blank" rel="noopener" data-src-title="미 상원, 대중국 첨단 AI 반도체 수출 규제 강화 법안 통과">
+        <div class="news-num">02</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">수출규제</span>
+            <span class="source-badge">VOA 한국어 홈페이지 |</span>
+            <span class="news-date">2026.12.22</span>
+          </div>
+          <div class="news-headline">미 상원, 대중국 첨단 AI 반도체 수출 규제 강화 법안 통과</div>
+          <div class="news-summary">미국 상원이 중국에 대한 최첨단 AI 반도체 수출 규제를 강화하는 법안을 통과시켰다. 수출 규제에도 불구하고 엔비디아의 첨단 반도체가 중국으로 유입됐다는 보도에 뒤이은 조치이다.</div>
+          <div class="accent-line">→ 대중국 수출 규제 강화는 반도체 사업장의 보안 관리와 중국 관련 인력·기술 접근 통제 기준을 재점검할 필요성을 높입니다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMibkFVX3lxTE9QazczQzUxRkg5X0xTVFNrbHJnamZua3M0SXV3eWpxaDZxV2FNR0ZGT0dfQUpOWU5zMC1XR3d2a09hZFU4UThVdHNUNG1BMC13TlBXZmNKUERDdEtIa19KTmJTNDhBTHVTN0haeEFR?oc=5" target="_blank" rel="noopener" data-src-title="TSMC(2330 TW), 엔비디아 등 요청에 3D D램 생산 검토설…“범용 메모리 진출 아냐”">
+        <div class="news-num">03</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">TSMC·D램</span>
+            <span class="source-badge">알파경제 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">TSMC, 엔비디아 등 요청에 3D D램 생산 검토설 제기</div>
+          <div class="news-summary">TSMC가 엔비디아 등의 요청에 따라 3D D램 생산을 검토하고 있다는 설이 제기됐다. 범용 메모리 시장에 진출하는 것은 아니라는 내용이 함께 나왔다.</div>
+          <div class="accent-line">→ 파운드리 업체의 메모리 사업 확장 움직임은 국내 메모리 경쟁 구도와 핵심 기술 인재 수급 전략에 변화를 가져올 수 있습니다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9yUkRGV0tPNW5ycU11R0V5UTVvaHVULThZNVA0YmdjV2NYWXNuUzh4ek80bzBLbXdPejQxUHRQNXlORGlHa3pTem8xWmR0cGVOOExpWWlvV1ZwM2FDd1ZNM2JBbTJRUERxaXliSkZha3g4OEN3ZHfSAXZBVV95cUxQWU5Kai0xcERuOEpZbnNOT0JCSGpLQkZEYV9uRy1PcDRzemV2R05RcVNtZjFxRmU5TzFLOHVuc18tVzRkRHBnQkRKcF9Pb0VwdGlVZkxTb1BkaGh6UERnY3ZxZUx4endKb2VLSVhmQ0I3dy1kRHdn?oc=5" target="_blank" rel="noopener" data-src-title="싱가포르, 엔비디아 반도체 중국 밀반입 의혹 메가스피드 재조사">
+        <div class="news-num">04</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">공급망·밀반출</span>
+            <span class="source-badge">MBC 뉴스 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">싱가포르, 엔비디아 반도체 중국 밀반입 의혹 메가스피드 재조사</div>
+          <div class="news-summary">싱가포르 정부가 미국의 수출통제 대상인 엔비디아 첨단 반도체를 중국에 밀반입한 의혹을 받는 데이터센터 기업 메가스피드에 대한 재조사에 착수했다.</div>
+          <div class="accent-line">→ 반도체 밀반출 의혹은 공급망 컴플라이언스 교육과 임직원 준법 관리 체계를 강화해야 할 필요성을 보여줍니다.</div>
+        </div>
+      </a>
+  </div></div>
+</div>
+<div class="card c7" id="c7">
+  <div class="card-header">
+    <div>
+      <div class="header-eyebrow">Display Industry</div>
+      <div class="header-title">디스플레이 기술/산업/경쟁사</div>
+      <div class="header-sub">OLED·MicroLED·기술동향·LGD·BOE·CSOT 등 경쟁사</div>
+    </div>
+    <span class="badge">Display</span>
+  </div>
+  <div class="card-body"><div class="news-list">
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE10MS1mV3BtOEVrYXNKb1FrQmpidDVEOW1UVHpfdDlQbUxtMDhHR3ctSmE2TXNBa0s0RG5PTVN2cS0wb3hnMzdsSmNCOUtvQXNOMnfSAVNBVV95cUxPcnBUMV82cUdFa1NNLW9iZFREZ3M0OGQ5U0pEZDNrQ3BoYTFJVzlWVTZiMGY2SjhzUV8ydkwtbHJiTThWekdSYlJWMUtjczlmeWFQMA?oc=5" target="_blank" rel="noopener" data-src-title="삼성디스플레이 QD-OLED, 글로벌 화질 검증 통과…색 표현력 기준치 120% 달성">
+        <div class="news-num">01</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">QD-OLED</span>
+            <span class="source-badge">서울경제 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">삼성디스플레이 QD-OLED, 글로벌 화질 검증 통과…색 표현 기준치 120% 달성</div>
+          <div class="news-summary">삼성디스플레이는 자발광 기술인 퀀텀닷 유기발광다이오드(QD-OLED)로 글로벌 인증기관의 화질 검증을 통과했다. 검증 결과 색 표현력은 기준치의 120%를 달성했다. 퀀텀닷 기술을 기반으로 밝은 화면에서도 풍부하고 선명한 색상을 구현한다.</div>
+          <div class="accent-line">→ 핵심 기술 경쟁력이 외부 검증으로 입증된 만큼, 기술 인재 채용과 역량 강화 방향을 설정하는 근거로 활용할 수 있다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qdWVzclU1dFhVeS16LVJRa1dLUElVaTJ4X2tXR240LUNRcjNxMzdRdURLZm1OYWtNN25kbVZ0bDc0UDZhbUhOZkp3Y3JyX1V4X2MxSEIxVVQ4bnVXNnBiQTV0aUZrOFU?oc=5" target="_blank" rel="noopener" data-src-title="효성 신화인터텍, 두께 20% 줄인 OLED 편광필름 내년 상반기 출시…중국 시장 공략">
+        <div class="news-num">02</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">OLED 소재</span>
+            <span class="source-badge">투데이e코노믹 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">효성 신화인터텍, 두께 20% 줄인 OLED 편광필름 내년 상반기 출시</div>
+          <div class="news-summary">효성 신화인터텍이 두께를 20% 줄인 OLED 편광필름을 내년 상반기에 출시할 계획이다. 이 제품으로 중국 시장 공략에 나선다.</div>
+          <div class="accent-line">→ 디스플레이 소재 업계의 신규 사업 진출이 이어지고 있어, 소재·부품 분야 전문 인력 수요 변화에 대비할 필요가 있다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOc1ZlVVAyaEc2TURfVk1FOThrRWR2YUw2ZmJPTHlPYkMzWmF1dEdIUzgyQk5NXzk2YUF1VmRDRzVjdGtEemhOSlJRMExCb2xfM1ZEOW5n?oc=5" target="_blank" rel="noopener" data-src-title="BOE, '예정대로' 6세대 B12 라인서 아이패드 에어 OLED 양산 목표">
+        <div class="news-num">03</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">경쟁사 동향</span>
+            <span class="source-badge">지디넷코리아 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">BOE, '예정대로' 6세대 B12 라인서 아이패드 에어 OLED 양산 목표</div>
+          <div class="news-summary">중국 BOE가 6세대 B12 라인에서 애플 아이패드 에어용 OLED 양산 계획을 유지하고 있는 것으로 파악됐다. BOE는 올해부터 양산 가동 중인 IT 8.6세대 B16 라인에서도 아이패드 에어 OLED 양산 방안을 추진하는 것으로 전해졌다. 애플은 새해 상반기 OLED를 적용한 11인치·13인치 아이패드 에어 2종을 출시할 예정이다.</div>
+          <div class="accent-line">→ 경쟁사의 대형 OLED 양산 확대로 국내 디스플레이 업계의 인력 경쟁이 심화될 수 있어 동향 모니터링이 필요하다.</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9qMlRtWDBpaGltbUpjN0tINzk5Z1VSU2RibXJWVkJsYy1VZWNLVHVCdUNWRnpaY0l2ejlDOF80WGdmWktSdkJQVlF0U0RsOUpfcU1XUGthejdhck53UlV2ZlFWV3g0cGxhYjE0Yg?oc=5" target="_blank" rel="noopener" data-src-title="LG디스플레이 유준석 상무 주식 117주 증가…451주 보유">
+        <div class="news-num">04</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">경쟁사 임원</span>
+            <span class="source-badge">파이낸스투데이 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">LG디스플레이 유준석 상무 주식 117주 증가…451주 보유</div>
+          <div class="news-summary">LG디스플레이 유준석 상무의 보유 주식이 117주 증가했다. 이에 따라 유 상무의 보유 주식은 총 451주가 됐다.</div>
+          <div class="accent-line">→ 경쟁사 임원의 지분 변동 흐름은 임원 보상 및 리텐션 제도를 벤치마킹할 때 참고할 수 있는 정보이다.</div>
+        </div>
+      </a>
+  </div></div>
+</div>
+<div class="card c8" id="c8">
+  <div class="card-header">
+    <div>
+      <div class="header-eyebrow">Korea Hot News</div>
+      <div class="header-title">대한민국 핫뉴스</div>
+      <div class="header-sub">실시간 인기검색어·정치·경제·사회·연예·스포츠·가십</div>
+    </div>
+    <span class="badge">Hot News</span>
+  </div>
+  <div class="card-body"><div class="news-list">
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQdlB3WXQtbVJuSDdRanhjaElqYVgtVVhCTjl5R2UzNjNxSDNuVjl4T0RlcXpNLVJhN0NGYUg3bmhQbk1pOG1pYk5PQ1ZkNnRvTm96WVdpNFdoV1FqTDQ0ZlU3ejNVLU5oQ0tQR18wSDB2Z1BZdHVMYU43eXlXb0JuVXpTSzctT1E?oc=5" target="_blank" rel="noopener" data-src-title="조희대측 &quot;재판 불만으로 탄핵소추권 남용… 직무정지가 목적&quot;">
+        <div class="news-num">01</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">탄핵소추</span>
+            <span class="source-badge">조선일보 |</span>
+            <span class="news-date">2026.12.22</span>
+          </div>
+          <div class="news-headline">조희대측 "재판 불만으로 탄핵소추권 남용… 직무정지가 목적"</div>
+          <div class="news-summary">조희대 대법원장 측은 21일 헌법재판소에 제출한 탄핵심판 답변서에서 국회가 재판에 대한 불만으로 탄핵소추권을 남용했다고 주장했다. 조 측은 이번 탄핵 추진을 직무정지를 위한 정치적 수단으로 규정했다. 헌재는 소추 사유의 적절성과 재판관 이해충돌 문제를 검토 중이다.</div>
+          <div class="accent-line">→ 사법부 수장의 탄핵 대응 쟁점인 만큼 임직원 대상 사실 중심의 안내가 필요하다</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE81U3FkTTkycFdkWkFVRENtdTM2ekJLYWw2UUs2RDV3YWlOLWtqYWpXbTl0UG1tell3TlVDdno0M0ZEX3lNZi11d01xdzVqTFcwSHVJdVhVVFdGUmR4NjBTd9IBeEFVX3lxTFBsazVpMXJsUE1rRXhTUHVCTURTX19ONmFxa3hiMExDMFBOeWNsN2FCQUwxRjBWZkZWNHVqZERERGRnVlV5aGtZMmNxRmh1VmxNTXU4Y1ljQ09WYk1EQ2NQU3hrcWl2aGJBTzc2QTdVYlliMHlYZnBNVQ?oc=5" target="_blank" rel="noopener" data-src-title="그린란드 총리 &quot;마두로 체포 뒤 美에 생포될 가능성 대비&quot;">
+        <div class="news-num">02</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">그린란드</span>
+            <span class="source-badge">뉴시스 |</span>
+            <span class="news-date">2026.12.22</span>
+          </div>
+          <div class="news-headline">그린란드 총리 "마두로 체포 뒤 美에 생포될 가능성 대비"</div>
+          <div class="news-summary">그린란드 지도부는 트럼프 미국 대통령의 병합 의지로 긴장이 고조됐을 당시 미국에 의해 총리가 생포될 가능성에 대비한 비상계획을 마련했던 것으로 드러났다. 옌스프레데리크 닐센 그린란드 총리는 21일(현지 시간) 덴마크 공영방송 DR과의 인터뷰에서 이같이 밝혔다.</div>
+          <div class="accent-line">→ 해외 정세 관련 기사로 국내 임직원 대상 핫뉴스 브리핑 대상에서는 제외를 검토한다</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE53c2kxam5MQThId3ZBeVczdWFLay1uOFhmQUJrV2VSZUctVHl2SzJQcmhDTUN0aGhiS1ZiN2JOSG1objJ3dHQyR1hNXzFuX1pvd0tSclZUOUI1VGNoWnlkSTViaUx3eEJIOU9uRDd4cTZCMEdTeDQwY3ppdXRGZw?oc=5" target="_blank" rel="noopener" data-src-title="[오피셜]충격 '공식발표', '손흥민 스승' 포체티노 떠나자마자 달려갔나...미국 대표팀, '前 호날두 스승' 로베르토 마르티네즈 감독 부임 확정">
+        <div class="news-num">03</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">미국축구</span>
+            <span class="source-badge">스포츠조선 |</span>
+            <span class="news-date">2026.12.22</span>
+          </div>
+          <div class="news-headline">미국 대표팀, 로베르토 마르티네즈 감독 부임 확정</div>
+          <div class="news-summary">미국 축구대표팀이 로베르토 마르티네즈 감독의 부임을 공식 발표했다. 발표는 포체티노 감독이 팀을 떠난 뒤 이뤄졌다.</div>
+          <div class="accent-line">→ 해외 스포츠 소식으로 국내 임직원 대상 핫뉴스 브리핑 대상에서는 제외를 검토한다</div>
+        </div>
+      </a>
+      <a class="news-item" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1eGpFTUY2WC1aRVM3LUVnTk5nWVJmd1J6LXo4ZUNQMTgyeU52NmJjYjVPU3cxN3hjSmhYTE4tWkM1YXhPZFlJRlVfX01vUG56OW5hcjJXWnlVVV9vZVRsTXhsTnpaZw?oc=5" target="_blank" rel="noopener" data-src-title="코스피 2.7% 올라 5,290 마감…코스닥도 1.6%↑">
+        <div class="news-num">04</div>
+        <div class="news-content">
+          <div class="news-tag-row">
+            <span class="tag">코스피</span>
+            <span class="source-badge">KBS 뉴스 |</span>
+            <span class="news-date">2026.12.21</span>
+          </div>
+          <div class="news-headline">코스피 2.7% 올라 5,290 마감…코스닥도 1.6%↑</div>
+          <div class="news-summary">코스피는 21일 전 거래일보다 139.86p(2.72%) 오른 5,290.34에 거래를 마쳤다. 코스닥은 12.27p(1.64%) 오른 759.19에 마감했다.</div>
+          <div class="accent-line">→ 증시 강세로 임직원의 자산 관리 관심이 높아질 수 있어 관련 안내를 검토할 필요가 있다</div>
+        </div>
+      </a>
+  </div></div>
+</div>
+</div>
+
+
+<div class="install-banner" id="installBanner">
+  <span id="installMsg"><b>홈 화면에 앱으로 추가</b>하면 알림 아이콘처럼 바로 열어볼 수 있어요.</span>
+  <button class="install-btn" id="installBtn" style="display:none;">설치하기</button>
+  <button class="install-close" id="installClose" aria-label="닫기">×</button>
+</div>
+
+<div class="page-footer">
+  <span class="footer-note">※ 2026.12.22 05:34 생성 · 수집기간: 2026.12.21 – 12.22<br>내부 정보 공유 목적으로만 활용</span>
+  <span class="footer-tag">Samsung Display · HR People Team</span>
+</div>
+
+
+<script>
+(function(){
+  var banner = document.getElementById('installBanner');
+  var msg = document.getElementById('installMsg');
+  var btn = document.getElementById('installBtn');
+  var closeBtn = document.getElementById('installClose');
+  if (!banner) return;
+
+  var isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+  var dismissed = false;
+  try { dismissed = localStorage.getItem('installBannerDismissed') === '1'; } catch(e){}
+  if (isStandalone || dismissed) return;
+
+  var ua = window.navigator.userAgent;
+  var isIOS = /iPad|iPhone|iPod/.test(ua) && !window.MSStream;
+  var deferredPrompt = null;
+
+  window.addEventListener('beforeinstallprompt', function(e){
+    e.preventDefault();
+    deferredPrompt = e;
+    btn.style.display = 'inline-block';
+    banner.classList.add('show');
+  });
+
+  if (isIOS) {
+    msg.innerHTML = '<b>홈 화면에 앱으로 추가</b>하려면 하단 공유 버튼(⬆️) → \'홈 화면에 추가\'를 눌러주세요.';
+    banner.classList.add('show');
+  }
+
+  btn.addEventListener('click', function(){
+    if (!deferredPrompt) return;
+    deferredPrompt.prompt();
+    deferredPrompt.userChoice.finally(function(){
+      deferredPrompt = null;
+      banner.classList.remove('show');
+    });
+  });
+
+  closeBtn.addEventListener('click', function(){
+    banner.classList.remove('show');
+    try { localStorage.setItem('installBannerDismissed', '1'); } catch(e){}
+  });
+})();
+</script>
+
+</body>
+</html>
